@@ -6,20 +6,12 @@
 ----
 
 [![Gitter](https://badges.gitter.im/mamoe/mirai.svg)](https://gitter.im/mamoe/mirai?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge)
-[![MiraiForum](https://img.shields.io/badge/post-on%20MiraiForum-yellow)](https://mirai.mamoe.net)
+[![未来论坛](https://img.shields.io/badge/post-on%20MiraiForum-yellow)](https://mirai.mamoe.net)
 
 mirai 是一个在全平台下运行，提供 QQ Android 协议支持的高效率机器人库
 
-这个项目的名字来源于
-     <p><a href = "http://www.kyotoanimation.co.jp/">京都动画</a>作品<a href = "https://zh.moegirl.org.cn/zh-hans/%E5%A2%83%E7%95%8C%E7%9A%84%E5%BD%BC%E6%96%B9">《境界的彼方》</a>的<a href = "https://zh.moegirl.org.cn/zh-hans/%E6%A0%97%E5%B1%B1%E6%9C%AA%E6%9D%A5">栗山未来(Kuriyama <b>mirai</b>)</a></p>
-     <p><a href = "https://www.crypton.co.jp/">CRYPTON</a>以<a href = "https://www.crypton.co.jp/miku_eng">初音未来</a>为代表的创作与活动<a href = "https://magicalmirai.com/2019/index_en.html">(Magical <b>mirai</b>)</a></p>
-图标以及形象由画师<a href = "https://github.com/DazeCake">DazeCake</a>绘制
-</div>
 
-
-## mirai
-
-**[English](README-eng.md)**  
+</
 
 ## 声明
 
@@ -31,12 +23,12 @@ mirai 是一个在全平台下运行，提供 QQ Android 协议支持的高效�
 
 ### 许可证
 
-    Copyright (C) 2019-2022 Mamoe Technologies and contributors.
+    版权所有 © 2019-2022 Mamoe Technologies 及其贡献者。
 
-    This program is free software: you can redistribute it and/or modify
-    it under the terms of the GNU Affero General Public License as
-    published by the Free Software Foundation, either version 3 of the
-    License, or (at your option) any later version.
+    本程序是自由软件：您可以重新分发它，并在遵守
+    在GNU Affero通用公共许可证的条款下对其进行修改，该许可证由
+    自由软件基金会发布，无论是第3版的
+    许可协议，或（由您选择）任何后续版本。
 
     This program is distributed in the hope that it will be useful,
     but WITHOUT ANY WARRANTY; without even the implied warranty of
