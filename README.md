@@ -1,12 +1,3 @@
-<div align="center">
-   <img width="160" src="docs/mirai.png" alt="logo"></br>
-
-   <img width="95" src="docs/mirai.svg" alt="title">
-
-----
-
-[![Gitter](https://badges.gitter.im/mamoe/mirai.svg)](https://gitter.im/mamoe/mirai?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge)
-[![未来论坛](https://img.shields.io/badge/post-on%20MiraiForum-yellow)](https://mirai.mamoe.net)
 
 mirai 是一个在全平台下运行，提供 QQ Android 协议支持的高效率机器人库
 
@@ -30,13 +21,13 @@ mirai 是一个在全平台下运行，提供 QQ Android 协议支持的高效�
     自由软件基金会发布，无论是第3版的
     许可协议，或（由您选择）任何后续版本。
 
-    This program is distributed in the hope that it will be useful,
-    but WITHOUT ANY WARRANTY; without even the implied warranty of
-    MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
-    GNU Affero General Public License for more details.
+    本程序以希望其有用为宗旨进行分发，
+    但不提供任何担保；甚至不提供默示的适销性或特定用途适用性的担保。
+    请参阅
+    有关更多详情，请参阅GNU Affero通用公共许可证。
 
-    You should have received a copy of the GNU Affero General Public License
-    along with this program.  If not, see <http://www.gnu.org/licenses/>.
+    您应当已收到一份GNU Affero通用公共许可证的副本
+    随本程序一并提供。如未收到，请参阅 <http://www.gnu.org/licenses/>。
 
 `mirai` 采用 `AGPLv3` 协议开源。为了整个社区的良性发展，我们**强烈建议**您做到以下几点：
 
